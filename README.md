@@ -97,3 +97,16 @@ El desarrollo del MVP se estructuró de manera rigurosa utilizando control de ve
 *   **Sprint 1: Cimiento de Red e Intercambio de Texto:** Configuración del Message Broker, controladores REST/STOMP en Spring Boot y validación de la mensajería síncrona en red local.
 *   **Sprint 2: Motor de Intercambio Técnico WebRTC:** Desarrollo del frontend nativo en JavaScript (`RTCPeerConnection`), captura e inyección del stream del dispositivo (`getUserMedia`) y enrutamiento del handshake técnico (`OFFER`/`ANSWER`).
 *   **Sprint 3: Interfaz Jitsi Premium, Controles y Despliegue Cloud:** Integración del layout unificado (Panel lateral de Chat + Doble rejilla de vídeo), control de estados de hardware, destrucción limpia de conexiones multimedia y contenerización con Docker para su despliegue en Render.
+
+---
+
+## 📸 Demostración Visual y Capturas
+
+### Vídeo de Funcionamiento (Videollamada P2P + Chat en Vivo)
+https://github.com/JoseJavaCifoVioleta/spring-videocall-p2p/blob/feature/issue-3-sprint3-interfaz-controlesRender/doc/videocall_prototype_demo_0.mp4
+
+### Capturas de la Interfaz
+
+| Sala de Videollamada (2 Participantes) | Controles Multimedia y Chat Síncrono |
+| :---: | :---: |
+| ![Sala de videollamada](doc/videocallfor2.jpg) | ![Controles y chat](doc/videocallfor2_2.jpg) |
